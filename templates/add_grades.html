@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Grade</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #3a7bd5, #3a6073);
+            padding: 20px;
+        }
+
+        .grade-card {
+            background: white;
+            width: 380px;
+            max-width: 100%;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .grade-card h1 {
+            text-align: center;
+            color: #3a6073;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        input[type="number"]:focus {
+            border-color: #3a7bd5;
+            outline: none;
+            box-shadow: 0 0 5px rgba(58, 123, 213, 0.4);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: #3a7bd5;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #2d62aa;
+        }
+
+        .back-btn {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #3a6073;
+            font-size: 14px;
+        }
+
+        .back-btn:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="grade-card">
+
+        <h1>Add Student Grade</h1>
+
+        <form method="POST">
+
+            <div class="form-group">
+                <label>Enter Grade</label>
+
+                <input
+                    type="number"
+                    name="grade"
+                    placeholder="e.g. 5"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Add Grade
+            </button>
+
+        </form>
+
+        <a href="/" class="back-btn">Back to Dashboard</a>
+
+    </div>
+
+</body>
+</html>

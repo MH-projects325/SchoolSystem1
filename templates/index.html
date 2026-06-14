@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: white;
+            width: 450px;
+            max-width: 100%;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .profile-card h1 {
+            text-align: center;
+            color: #203a43;
+            margin-bottom: 30px;
+        }
+
+        .info-box {
+            background: #f4f7fb;
+            border-radius: 14px;
+            padding: 18px;
+            margin-bottom: 18px;
+            transition: 0.3s;
+        }
+
+        .info-box:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .label {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 6px;
+        }
+
+        .value {
+            font-size: 20px;
+            font-weight: bold;
+            color: #203a43;
+        }
+
+        .grades {
+            color: #16a34a;
+        }
+
+        .back-btn {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            text-decoration: none;
+            background: #203a43;
+            color: white;
+            padding: 12px;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #162c33;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+
+        <h1>Student Information</h1>
+
+        <div class="info-box">
+            <div class="label">Student Name</div>
+            <div class="value">{{ student_name }}</div>
+        </div>
+
+        <div class="info-box">
+            <div class="label">Class</div>
+            <div class="value">{{ class_name }}</div>
+        </div>
+
+        <div class="info-box">
+            <div class="label">Grades</div>
+            <div class="value grades">{{ grades }}</div>
+        </div>
+
+        <a href="/" class="back-btn">Back to Dashboard</a>
+
+    </div>
+
+</body>
+</html>

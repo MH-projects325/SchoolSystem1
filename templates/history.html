@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student History</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #4b6cb7, #182848);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .history-card {
+            background: white;
+            width: 550px;
+            max-width: 100%;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .history-card h1 {
+            text-align: center;
+            color: #182848;
+            margin-bottom: 25px;
+        }
+
+        .history-box {
+            background: #f4f7fb;
+            border-radius: 14px;
+            padding: 20px;
+            min-height: 220px;
+            border: 1px solid #dbe3ee;
+            overflow-y: auto;
+        }
+
+        .history-item {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            color: #333;
+            font-size: 16px;
+        }
+
+        .history-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .back-btn {
+            display: block;
+            text-align: center;
+            margin-top: 25px;
+            text-decoration: none;
+            background: #182848;
+            color: white;
+            padding: 12px;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #0f1b35;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="history-card">
+
+        <h1>Student Activity History</h1>
+
+        <div class="history-box">
+
+            <div class="history-item">
+                {{ history }}
+            </div>
+
+        </div>
+
+        <a href="/" class="back-btn">Back to Dashboard</a>
+
+    </div>
+
+</body>
+</html>
